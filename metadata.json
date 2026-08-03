@@ -1,0 +1,6 @@
+{
+  "name": "Website IP Finder",
+  "description": "Find website IP address, DNS records, hosting details, and WHOIS information instantly with a modern cyber dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
